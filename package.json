@@ -17,8 +17,8 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "@sentry/nextjs": "11.8.0",
-    "@serwist/next": "9.5.13",
+    "@sentry/nextjs": "11.21.0",
+    "@serwist/next": "9.6.0",
     "@tailwindcss/postcss": "4.3.3",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
